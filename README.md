@@ -1,123 +1,88 @@
+[README-cyberpunk.md](https://github.com/user-attachments/files/36522019/README-cyberpunk.md)
 <div align="center">
 
-# 👋 Olá, eu sou [Lorran]
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00F5FF,45:6527D5,100:FF00A8&text=LORRAN%20RIBEIRO&fontColor=FFFFFF&fontSize=44&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20BUILDING%20THE%20FUTURE&descAlignY=58&descSize=13&animation=twinkling" width="100%" alt="Banner cyberpunk Lorran Ribeiro" />
 
-### 👨‍💻 Desenvolvedor Full Stack 
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1100&color=00F5FF&center=true&vCenter=true&width=700&lines=Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Transformando+ideias+em+c%C3%B3digo;Aprendendo%2C+construindo+e+evoluindo" alt="Animação de apresentação" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00C4FF&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack;Construindo+soluções+escaláveis;Sempre+aprendendo+novas+tecnologias" alt="Typing SVG" />
+[![GitHub](https://img.shields.io/badge/GitHub-Lorran--Ribeiro-111827?style=for-the-badge&logo=github&logoColor=00F5FF)](https://github.com/Lorran-Ribeiro)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-111827?style=for-the-badge&logo=linkedin&logoColor=00F5FF)](https://linkedin.com/in/lorran-r)
 
 </div>
 
 ---
 
-## 🚀 Sobre Mim
+## `01 // SOBRE MIM`
 
-Sou um desenvolvedor em  fase de desenvolvimento, front-end e back-end.
+Sou estudante de **Desenvolvimento Full Stack no SENAI**, focado em construir aplicações web e evoluir continuamente como desenvolvedor.
 
-- 🔭 Desenvolvendo aplicações web escaláveis
-- 🌱 Aprimorando conhecimentos em arquitetura de software
-- 💡 Focado em boas práticas de desenvolvimento
-- 🤝 Aberto a colaborações em projetos inovadores
-- 📚 Aprendizado contínuo e evolução profissional
+Atualmente, venho trabalhando com desenvolvimento de interfaces, criação e integração de APIs e persistência de dados. Gosto de entender como cada parte funciona — do componente no frontend à regra de negócio no backend — em vez de apenas fazer o código funcionar.
 
----
+- `▸` Desenvolvendo aplicações com Angular e TypeScript.
+- `▸` Construindo APIs com Node.js e NestJS.
+- `▸` Trabalhando com MongoDB, autenticação e integração REST.
+- `▸` Aprimorando testes automatizados, organização e boas práticas.
 
-# 🛠️ Tecnologias e Ferramentas
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,angular,nodejs,mongodb,git,github" />
-
-</div>
-
----
-
-## 💼 Competências
-
-### Front-end
-
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-<img src="https://img.shields.io/badge/Front--End_Development-61DAFB?style=for-the-badge&logo=frontendmentor&logoColor=black"/>
-</p>
-
-### Back-end
-
-<p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/API_REST-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/Back--End_Development-4CAF50?style=for-the-badge&logo=serverless&logoColor=white"/>
-</p>
-
-### Banco de Dados
-
-<p>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data_Modeling-FF9800?style=for-the-badge&logo=databricks&logoColor=white"/>
-</p>
-
-### Versionamento e Ferramentas
-
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
-
-### Metodologias Ágeis
-
-<p>
-<img src="https://img.shields.io/badge/Scrum-6DB33F?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Kanban-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-</p>
-
----
-
-# 📊 Estatísticas GitHub
+## `02 // TECH STACK`
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Lochest&show_icons=true&theme=tokyonight&count_private=true"/>
+### FRONT-END
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lochest&layout=compact&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular" alt="HTML, CSS, JavaScript, TypeScript e Angular" />
+
+### BACK-END & DATABASE
+
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,mongodb" alt="Node.js, NestJS e MongoDB" />
+
+### TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub e Visual Studio Code" />
 
 </div>
----
 
-# 🔥 Sequência de Contribuições
+## `03 // PROJETO EM DESTAQUE`
+
+### ◈ AgroAgrega — E-commerce
+
+Projeto colaborativo de e-commerce em desenvolvimento, no qual venho aplicando conceitos de frontend, backend e integração entre serviços.
+
+**Contribuições e funcionalidades trabalhadas:**
+
+- Fluxos de autenticação e recuperação de senha.
+- Criação e gerenciamento de pedidos.
+- Integração com APIs e cálculo de frete.
+- Controle de acesso e operações administrativas.
+
+**Tecnologias do projeto:**
+
+![Angular](https://img.shields.io/badge/Angular-0D1117?style=flat-square&logo=angular&logoColor=00F5FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=00F5FF)
+![NestJS](https://img.shields.io/badge/NestJS-0D1117?style=flat-square&logo=nestjs&logoColor=FF00A8)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=00F5FF)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=00F5FF)
+
+## `04 // GITHUB STATS`
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Lorran-Ribeiro&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Lorran-Ribeiro&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=E6EDF3&icon_color=FF00A8&rank_icon=github" alt="Estatísticas do GitHub" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lorran-Ribeiro&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=E6EDF3" alt="Linguagens mais utilizadas" />
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Lorran-Ribeiro&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00A8&currStreakLabel=00F5FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Sequência de contribuições" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lorran-Ribeiro&bg_color=0D1117&color=00F5FF&line=FF00A8&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade do GitHub" />
 
 </div>
 
----
-
-# 📈 Atividade
+## `05 // CONNECT`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Lorran-Ribeiro&theme=tokyo-night"/>
+**Vamos trocar ideias e construir algo juntos.**
 
-</div>
-
----
-
-
-# 📫 Contato
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lorran-r)
-
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
-
-</div>
-
+[![GitHub](https://img.shields.io/badge/EXPLORE%20MEU%20GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF)](https://github.com/Lorran-Ribeiro)
+[![LinkedIn](https://img.shields.io/badge/MEU%20LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF00A8)](https://linkedin.com/in/lorran-r)
 
 </div>
 
@@ -125,8 +90,10 @@ Sou um desenvolvedor em  fase de desenvolvimento, front-end e back-end.
 
 <div align="center">
 
-### ⭐ Obrigado pela visita!
+<sub><code>SYSTEM STATUS: ALWAYS LEARNING // ALWAYS BUILDING</code></sub>
 
-"Transformando ideias em soluções através do código."
+**"O futuro é construído linha por linha."**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00A8,55:6527D5,100:00F5FF&height=110&section=footer" width="100%" alt="Rodapé neon" />
 
 </div>
