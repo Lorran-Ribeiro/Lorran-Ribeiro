@@ -14,7 +14,7 @@
 
 ## `01 // SOBRE MIM`
 
-Sou estudante de **Desenvolvimento Full Stack no SENAI**, focado em construir aplicações web e evoluir continuamente como desenvolvedor.
+Sou estudante de **Desenvolvimento Full Stack da Petrobras em parceria com o SENAI**, focado em construir aplicações web e evoluir continuamente como desenvolvedor.
 
 Atualmente, venho trabalhando com desenvolvimento de interfaces, criação e integração de APIs e persistência de dados. Gosto de entender como cada parte funciona — do componente no frontend à regra de negócio no backend — em vez de apenas fazer o código funcionar.
 
