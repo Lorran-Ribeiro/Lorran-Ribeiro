@@ -1,7 +1,10 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00F5FF,45:6527D5,100:FF00A8&text=LORRAN%20RIBEIRO&fontColor=FFFFFF&fontSize=44&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20BUILDING%20THE%20FUTURE&descAlignY=58&descSize=13&animation=twinkling" width="100%" alt="Banner cyberpunk Lorran Ribeiro" />
+
+<img src="https://media1.tenor.com/m/RY0oI77G1tgAAAAd/neon-neon-city.gif" width="100%" alt="Animação de cidade cyberpunk com chuva e luzes neon" />
+
+<sub>🌃 NEON CITY // RAIN LOOP — GIF via <a href="https://tenor.com/view/neon-neon-city-city-rain-lights-city-gif-27006540">Tenor</a></sub>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&pause=1100&color=00F5FF&center=true&vCenter=true&width=700&lines=Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;Transformando+ideias+em+c%C3%B3digo;Aprendendo%2C+construindo+e+evoluindo" alt="Animação de apresentação" />
 
