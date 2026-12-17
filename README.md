@@ -1,4 +1,4 @@
-[README-cyberpunk.md](https://github.com/user-attachments/files/36522019/README-cyberpunk.md)
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:00F5FF,45:6527D5,100:FF00A8&text=LORRAN%20RIBEIRO&fontColor=FFFFFF&fontSize=44&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20BUILDING%20THE%20FUTURE&descAlignY=58&descSize=13&animation=twinkling" width="100%" alt="Banner cyberpunk Lorran Ribeiro" />
@@ -71,7 +71,7 @@ Projeto colaborativo de e-commerce em desenvolvimento, no qual venho aplicando c
 
 <img width="65%" src="https://streak-stats.demolab.com?user=Lorran-Ribeiro&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00A8&currStreakLabel=00F5FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="Sequência de contribuições" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lorran-Ribeiro&bg_color=0D1117&color=00F5FF&line=FF00A8&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de atividade do GitHub" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lorran-Ribeiro&bg_color=0D1117&color=00F5FF&line=FF00A8&point=FFFFFF&area=true&hide_border=true" alt="" />
 
 </div>
 
